@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <style>
+    @font-face {
+      font-family: "figtree";
+      src: url("assets/fonts/Figtree-VariableFont_wght.ttf");
+    }
+
+    :root {
+      --primary-color: #F4D04E;
+      --secondary-color: #111111;
+      --gray-color: #6B6B6B;
+      font-family: 'figtree';
+    }
+
+    body {
+      background-color: var(--primary-color);
+      margin: auto;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: left;
+    }
+
+    .card {
+      background-color: white;
+      width: 30em;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 8px 8px 0 black;
+      border-radius: 20px;
+      padding: 24px;
+      text-wrap: wrap;
+
+    }
+
+    .description {
+      padding: 24px 0;
+    }
+
+    img {
+      width: 100%;
+      fill: var(--primary-color);
+      border-radius: 10px;
+    }
+
+    .d-flex {
+      display: flex;
+      flex-direction: column;
+
+    }
+
+    button {
+      background-color: var(--primary-color);
+      cursor: pointer;
+      border: none;
+      border-radius: 4px;
+      padding: 4px 12px;
+      width: fit-content;
+      text-align: left;
+    }
+
+    a {
+      text-decoration: none;
+      color: #111111;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2.0rem;
+    }
+
+    h1,
+    p {
+      margin: 12px 0 0 0;
+    }
+
+    h1:hover {
+      color: var(--primary-color);
+      cursor: pointer;
+    }
+
+    p:nth-child(1) {
+      font-size: 0.5rem;
+    }
+
+    p:last-child {
+      font-size: 1.2rem;
+      color: var(--gray-color);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container card d-flex">
+    <img src="./assets/images/illustration-article.svg" alt="illustration article">
+    <div class="description d-flex">
+      <button type="submit"><a href="#">Learning</a></button>
+      <p>Published 21 Dec 2023</p>
+      <h1><b>Html and css foundation</b></h1>
+      <p>These languages are the backbone of every website, defining structure, content, and presentation.</p>
+    </div>
+  </div>
+</body>
+
+</html>
